@@ -98,6 +98,7 @@ public class CalculadoraEjemplo {
         System.out.println("Resta: "          + calc.resta());
         System.out.println("Multiplicación: " + calc.multiplicacion());
         System.out.println("División: "       + calc.division());
+        System.out.println("Otra Suma para probar el segundo commit: "           + calc.suma());
 
         // Prueba división por cero
         CalculadoraEjemplo calc2 = new CalculadoraEjemplo(8, 0);
