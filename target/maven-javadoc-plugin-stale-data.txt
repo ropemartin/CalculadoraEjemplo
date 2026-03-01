@@ -1,0 +1,42 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+--no-fonts
+-encoding
+'UTF-8'
+-protected
+--release
+25
+-sourcepath
+'C:/Users/Robert/Documents/NetBeansProjects/CalculadoraEjemplo/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'C:/Users/Robert/Documents/NetBeansProjects/CalculadoraEjemplo/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'CalculadoraEjemplo 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'CalculadoraEjemplo 1.0-SNAPSHOT API'
+com.mycompany.calculadoraejemplo
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\src\main\java = 1772391124295
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\allclasses-index.html = 1772391582842
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\allpackages-index.html = 1772391582844
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\element-list = 1772391582826
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\help-doc.html = 1772391582856
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\index-all.html = 1772391582851
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\index.html = 1772391582854
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\member-search-index.js = 1772391582847
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\module-search-index.js = 1772391582844
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\overview-tree.html = 1772391582838
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\package-search-index.js = 1772391582846
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\search.html = 1772391582853
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\tag-search-index.js = 1772391582847
+C:\Users\Robert\Documents\NetBeansProjects\CalculadoraEjemplo\target\reports\apidocs\type-search-index.js = 1772391582846
